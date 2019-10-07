@@ -1,6 +1,4 @@
-Welcome to the SecureWall Secure Router wiki!
-
-[Donate](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=Z3EZ8WATXXDMU&source=url)
+Welcome to SecureWall Secure Router! [Donate](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=Z3EZ8WATXXDMU&source=url)
 
 # DIY Installation Options
 * Hardware to Purchase
