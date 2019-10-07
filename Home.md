@@ -1,6 +1,6 @@
 Welcome to SecureWall Secure Router! 
 
-(Ways to support)[Ways_to_Support_us]
+(Ways to support this project)[https://github.com/SecuritasMachina/SecureWall_Secure_Router/wiki/Ways-to-Support-this-project]
 
 # DIY Installation Options
 * Hardware to Purchase
