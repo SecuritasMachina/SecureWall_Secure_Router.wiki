@@ -1,6 +1,4 @@
-Welcome to SecureWall Secure Router! 
-
-(Ways to support this project)[https://github.com/SecuritasMachina/SecureWall_Secure_Router/wiki/Ways-to-Support-this-project]
+Welcome to SecureWall Secure Router - Low cost endpoint protection! 
 
 # DIY Installation Options
 * Hardware to Purchase
@@ -23,4 +21,5 @@ sudo ./installSecureWall-raspbian.sh
 * [Gold $10.99 Monthly](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=G76DMQ5FURK6C)
 * [Platinum $15.99 Monthly](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=9YBPKM38STE68)
 
+[Ways to support this project](https://github.com/SecuritasMachina/SecureWall_Secure_Router/wiki/Ways-to-Support-this-project)
 
