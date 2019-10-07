@@ -21,5 +21,5 @@ sudo ./installSecureWall-raspbian.sh
 * [Gold $10.99 Monthly](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=G76DMQ5FURK6C)
 * [Platinum $15.99 Monthly](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=9YBPKM38STE68)
 
-[Ways to support this project](https://github.com/SecuritasMachina/SecureWall_Secure_Router/wiki/Ways-to-Support-this-project)
+[Ways to support this project](https://github.com/SecuritasMachina/SecureWall_Secure_Router/wiki/Ways-to-support-this-project)
 
