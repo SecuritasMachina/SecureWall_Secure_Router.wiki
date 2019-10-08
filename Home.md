@@ -8,13 +8,13 @@ Welcome to SecureWall Secure Router - Low cost endpoint protection!
   * [SanDisk 32GB Ultra microSDHC UHS-I Memory Card](https://www.amazon.com/gp/product/B073JWXGNT/ref=as_li_tl?ie=UTF8&camp=1789&creative=9325&creativeASIN=B073JWXGNT&linkCode=as2&tag=securitasmach-20&linkId=d3bcf22302d4d22ca830bb569a75a78b)
 * Installation
   * [Install one root certificate](http://www.securitasmachina.com/SecuritasWallCert.crt) for Client Browsers & Utilities using SSL/TLS
-
   * RaspBerry Raspbian
 ```bash
 wget https://raw.githubusercontent.com/SecuritasMachina/SecuritasMachina-Distrib/master/distrib/installSecureWall-raspbian.sh
 sudo chmod ug+x installSecureWall-raspbian.sh
 sudo ./installSecureWall-raspbian.sh
 ```
+  * Connect device to back of your router with ethernet cable and connect your devices to the SecuritasWall access point.
 # Preassembled & Preloaded
 * [$219 USD](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=TD5MALSSDY966)
 
