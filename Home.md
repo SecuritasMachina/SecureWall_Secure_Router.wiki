@@ -6,6 +6,8 @@ Welcome to SecureWall Secure Router - Low cost endpoint protection!
   * [CanaKit Raspberry Pi 4 Power Supply (USB-C)](https://www.amazon.com/gp/product/B07TYQRXTK/ref=as_li_tl?ie=UTF8&camp=1789&creative=9325&creativeASIN=B07TYQRXTK&linkCode=as2&tag=securitasmach-20&linkId=cd62f583f131a77bdd9930554541a3f4)
   * [PI4 Aluminum case with Fan & Heatsinks](https://www.amazon.com/gp/product/B07VG5Q6MC/ref=as_li_tl?ie=UTF8&camp=1789&creative=9325&creativeASIN=B07VG5Q6MC&linkCode=as2&tag=securitasmach-20&linkId=bdbe9f7d344dd5f93ebc8b3409cc3153)
   * [SanDisk 32GB Ultra microSDHC UHS-I Memory Card](https://www.amazon.com/gp/product/B073JWXGNT/ref=as_li_tl?ie=UTF8&camp=1789&creative=9325&creativeASIN=B073JWXGNT&linkCode=as2&tag=securitasmach-20&linkId=d3bcf22302d4d22ca830bb569a75a78b)
+  * [Mediabridge Ethernet Cable (10 Feet) - Supports Cat6](https://www.amazon.com/gp/product/B003O973OA/ref=as_li_tl?ie=UTF8&camp=1789&creative=9325&creativeASIN=B003O973OA&linkCode=as2&tag=securitasmach-20&linkId=d3bcf22302d4d22ca830bb569a75a78b)
+
 * Installation
   * [Install one root certificate](http://www.securitasmachina.com/SecuritasWallCert.crt) for Client Browsers & Utilities using SSL/TLS
   * RaspBerry Raspbian
