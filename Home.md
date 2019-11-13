@@ -1,4 +1,4 @@
-Welcome to SecureWall Secure Router - Low cost endpoint protection! 
+Welcome to SecureWall Secure WIFI Router - Low cost endpoint protection! 
 
 # DIY Installation Options
 * Hardware to Purchase
