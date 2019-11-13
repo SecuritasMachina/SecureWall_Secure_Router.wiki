@@ -19,7 +19,7 @@ wget https://raw.githubusercontent.com/SecuritasMachina/SecuritasMachina-Distrib
 sudo chmod ug+x installSecureWall-raspbian.sh
 sudo ./installSecureWall-raspbian.sh
 ```
-  * Connect device to back of your router with ethernet cable and connect your devices to the SecuritasWall access point.  Default password is "somepassword" no qoutes.
+  * Connect device to back of your router with ethernet cable and connect your devices to the SecuritasWall access point.  Default password is "somepassword" no quotes.
 
 # Preassembled & Preloaded
 * [$219 USD](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=TD5MALSSDY966)
