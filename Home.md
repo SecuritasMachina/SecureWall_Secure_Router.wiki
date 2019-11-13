@@ -12,6 +12,8 @@ Welcome to SecureWall Secure WIFI Router - Low cost endpoint protection!
   * [Install RaspBerry Raspbian with desktop](https://www.raspberrypi.org/downloads/raspbian/)
   * [Install one root certificate](http://www.securitasmachina.com/SecuritasWallCert.crt) for Client Browsers & Utilities using SSL/TLS
 
+* Open console and run the following
+
 ```bash
 wget https://raw.githubusercontent.com/SecuritasMachina/SecuritasMachina-Distrib/master/distrib/installSecureWall-raspbian.sh
 sudo chmod ug+x installSecureWall-raspbian.sh
