@@ -26,8 +26,6 @@ Welcome to SecureWall Secure WIFI Router - Low cost endpoint protection!
   * Plug in CanaKit Raspberry Pi 4 Power Supply (USB-C) into RaspBerryPI and wall outlet
   * Should look similar to: ![](https://github.com/SecuritasMachina/SecureWall_Secure_Router/blob/master/images/Assembledcables.png)
   * Wait for desktop to appear ![](https://github.com/SecuritasMachina/SecureWall_Secure_Router/raw/master/images/secureWall-Console.png)
-* Configure your devices use your new WiFi router
-  * Install root certificate for your PC/Mac/iPhone/Android by downloading http://www.securitasmachina.com/SecuritasWallCert.crt and double clicking the file
 * Open console and run the following
 
 ```bash
@@ -35,6 +33,9 @@ wget https://raw.githubusercontent.com/SecuritasMachina/SecuritasMachina-Distrib
 sudo chmod ug+x installSecureWall-raspbian.sh
 sudo ./installSecureWall-raspbian.sh
 ```
+  
+* Configure your devices use your new WiFi router
+  * Install root certificate for your PC/Mac/iPhone/Android by downloading http://www.securitasmachina.com/SecuritasWallCert.crt and double clicking the file
   * Connect device to back of your router with ethernet cable and connect your devices to the SecuritasWall access point.  Default password is "somepassword" no quotes.
 
 # Preassembled & Preloaded
