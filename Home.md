@@ -7,7 +7,8 @@ Welcome to SecureWall Secure WIFI Router - Low cost endpoint protection!
   * [PI4 Aluminum case with Fan & Heatsinks](https://www.amazon.com/gp/product/B07VG5Q6MC/ref=as_li_tl?ie=UTF8&camp=1789&creative=9325&creativeASIN=B07VG5Q6MC&linkCode=as2&tag=securitasmach-20&linkId=bdbe9f7d344dd5f93ebc8b3409cc3153)
   * [SanDisk 32GB Ultra microSDHC UHS-I Memory Card](https://www.amazon.com/gp/product/B073JWXGNT/ref=as_li_tl?ie=UTF8&camp=1789&creative=9325&creativeASIN=B073JWXGNT&linkCode=as2&tag=securitasmach-20&linkId=d3bcf22302d4d22ca830bb569a75a78b)
   * [Mediabridge Ethernet Cable (10 Feet) - Supports Cat6](https://www.amazon.com/gp/product/B003O973OA/ref=as_li_tl?ie=UTF8&camp=1789&creative=9325&creativeASIN=B003O973OA&linkCode=as2&tag=securitasmach-20&linkId=d3bcf22302d4d22ca830bb569a75a78b) 
-  * Assemble ![](https://github.com/SecuritasMachina/SecureWall_Secure_Router/raw/master/images/SecureWall Installed.png)
+  * Assemble 
+![](https://github.com/SecuritasMachina/SecureWall_Secure_Router/raw/master/images/SecureWall Installed.png)
 * Setup Hardware
   * Connect USB Mouse & Keyboard 
   * Connect a HDMI Monitor
