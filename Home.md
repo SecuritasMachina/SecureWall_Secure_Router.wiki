@@ -8,7 +8,7 @@ Welcome to SecureWall Secure WIFI Router - Low cost endpoint protection!
   * [SanDisk 32GB Ultra microSDHC UHS-I Memory Card](https://www.amazon.com/gp/product/B073JWXGNT/ref=as_li_tl?ie=UTF8&camp=1789&creative=9325&creativeASIN=B073JWXGNT&linkCode=as2&tag=securitasmach-20&linkId=d3bcf22302d4d22ca830bb569a75a78b)
   * [Mediabridge Ethernet Cable (10 Feet) - Supports Cat6](https://www.amazon.com/gp/product/B003O973OA/ref=as_li_tl?ie=UTF8&camp=1789&creative=9325&creativeASIN=B003O973OA&linkCode=as2&tag=securitasmach-20&linkId=d3bcf22302d4d22ca830bb569a75a78b) 
   * Assemble 
-![](https://github.com/SecuritasMachina/SecureWall_Secure_Router/raw/master/images/SecureWallInstalled.png)
+![](https://github.com/SecuritasMachina/SecureWall_Secure_Router/raw/master/images/installed.png)
 * Setup Hardware
   * Connect USB Mouse & Keyboard 
   * Connect a HDMI Monitor
@@ -22,10 +22,10 @@ Welcome to SecureWall Secure WIFI Router - Low cost endpoint protection!
   * Select the SD card you wish to write your image to.
   * Review your selections and click 'Flash!' to begin writing data to the SD card.
 * Power up
-  * Insert MicroSD card into RaspberryPi ![](https://github.com/SecuritasMachina/SecureWall_Secure_Router/raw/master/images/SecureWallMicrosdslot.png)
+  * Insert MicroSD card into RaspberryPi ![](https://github.com/SecuritasMachina/SecureWall_Secure_Router/raw/master/images/microsdslot.png)
   * Plug in CanaKit Raspberry Pi 4 Power Supply (USB-C) into RaspBerryPI and wall outlet
-  * Should look similar to: ![](https://github.com/SecuritasMachina/SecureWall_Secure_Router/raw/master/images/SecureWallAssembledcables.png)
-  * Wait for desktop to appear ![](https://github.com/SecuritasMachina/SecureWall_Secure_Router/raw/master/images/SecureWallConsole.png)
+  * Should look similar to: ![](https://github.com/SecuritasMachina/SecureWall_Secure_Router/blob/master/images/Assembledcables.png)
+  * Wait for desktop to appear ![](https://github.com/SecuritasMachina/SecureWall_Secure_Router/raw/master/images/secureWall-Console.png)
 * Configure your devices use your new WiFi router
   * Install root certificate for your PC/Mac/iPhone/Android by downloading http://www.securitasmachina.com/SecuritasWallCert.crt and double clicking the file
 * Open console and run the following
