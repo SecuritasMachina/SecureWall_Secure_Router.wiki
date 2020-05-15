@@ -41,7 +41,7 @@ sudo ./installSecureWall-raspbian.sh
 # Preassembled & Preloaded
 * [$219 USD](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=TD5MALSSDY966)
 
-# Annual Subscription Options
+# Annual Support Options
 * [Silver $6.99 Monthly](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=4G77H6Y9HRTSJ)
 * [Gold $10.99 Monthly](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=G76DMQ5FURK6C)
 * [Platinum $15.99 Monthly](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=9YBPKM38STE68)
