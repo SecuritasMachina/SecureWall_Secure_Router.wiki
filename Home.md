@@ -48,3 +48,5 @@ sudo ./installSecureWall-raspbian.sh
 
 [Ways to support this project](https://github.com/SecuritasMachina/SecureWall_Secure_Router/wiki/Ways-to-support-this-project)
 
+Note, since the pictures were taken, I upgraded the heatsink to control heat better and prevent throttling down.
+
